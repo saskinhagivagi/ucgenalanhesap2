@@ -5,4 +5,4 @@ yukseklik = float(input("Üçgenin yüksekliğini girin: "))
 
 alan = (taban * yukseklik) / 2
 
-print(f"Üçgenin alanı: {alan}")
+print("Üçgenin alanı: (alan)")
